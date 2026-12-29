@@ -1,11 +1,10 @@
 <a href="https://antonshyshenko.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg"><img src="assets/header-dark.svg" width="100%" alt="Ideas that work. My projects and stickers around the words"></picture></a>
 
 <p align="center">
-  <a href="https://antonshyshenko.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/buttons/portfolio-light.svg"><img src="assets/buttons/portfolio-dark.svg" height="34" alt="Open my portfolio"></picture></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/anton-shyshenko-82798b310/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/buttons/linkedin-light.svg"><img src="assets/buttons/linkedin-dark.svg" height="34" alt="LinkedIn"></picture></a>
-  &nbsp;
-  <a href="mailto:anton.shyshenko@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/buttons/email-light.svg"><img src="assets/buttons/email-dark.svg" height="34" alt="Write to me"></picture></a>
+  <a href="https://antonshyshenko.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/buttons/portfolio-light.svg"><img src="assets/buttons/portfolio-dark.svg" height="40" alt="Open my portfolio"></picture></a>
+  <a href="https://github.com/Banderos14"><picture><source media="(prefers-color-scheme: light)" srcset="assets/buttons/follow-light.svg"><img src="assets/buttons/follow-dark.svg" height="40" alt="Follow me on GitHub"></picture></a>
+  <a href="https://www.linkedin.com/in/anton-shyshenko-82798b310/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/buttons/linkedin-light.svg"><img src="assets/buttons/linkedin-dark.svg" height="40" alt="LinkedIn"></picture></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=anton.shyshenko@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/buttons/email-light.svg"><img src="assets/buttons/email-dark.svg" height="40" alt="Write to me"></picture></a>
 </p>
 
 ## For clients
@@ -48,11 +47,18 @@
   <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
   <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8">
+  <img alt="SCSS" src="https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white">
+  <img alt="Motion" src="https://img.shields.io/badge/Motion-0055FF?style=flat-square&logo=framer&logoColor=white">
   <img alt="Three.js" src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white">
-  <img alt="Firebase" src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white">
-  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-1C1C1C?style=flat-square&logo=supabase&logoColor=3FCF8E">
-  <img alt="Stripe" src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white">
-  <img alt="Swift" src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white">
   <img alt="Blender" src="https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white">
   <img alt="Figma" src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white">
+  <img alt="Firebase" src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white">
+  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-1C1C1C?style=flat-square&logo=supabase&logoColor=3FCF8E">
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
+  <img alt="Stripe" src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white">
+  <img alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white">
+  <img alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white">
+  <img alt="Vitest" src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white">
+  <img alt="Swift" src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white">
 </p>
