@@ -4,7 +4,7 @@
   <a href="https://antonshyshenko.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/links/portfolio-light.svg"><img src="assets/links/portfolio-dark.svg" height="40" alt="Open my portfolio"></picture></a>
   <a href="https://github.com/Banderos14"><picture><source media="(prefers-color-scheme: light)" srcset="assets/links/follow-light.svg"><img src="assets/links/follow-dark.svg" height="40" alt="Follow me on GitHub"></picture></a>
   <a href="https://www.linkedin.com/in/anton-shyshenko-82798b310/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/links/linkedin-light.svg"><img src="assets/links/linkedin-dark.svg" height="40" alt="LinkedIn"></picture></a>
-  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=anton.shyshenko@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/links/email-light.svg"><img src="assets/links/email-dark.svg" height="40" alt="Write to me"></picture></a>
+  <a href="mailto:anton.shyshenko@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/links/email-light.svg"><img src="assets/links/email-dark.svg" height="40" alt="Write to me"></picture></a>
 </p>
 
 ## For clients
