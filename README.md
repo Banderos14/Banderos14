@@ -1,40 +1,40 @@
 <a href="https://antonshyshenko.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg"><img src="assets/header-dark.svg" width="100%" alt="Ideas that work. My projects and stickers around the words"></picture></a>
 
 <p align="center">
-  <a href="https://antonshyshenko.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/buttons/portfolio-light.svg"><img src="assets/buttons/portfolio-dark.svg" height="40" alt="Open my portfolio"></picture></a>
-  <a href="https://github.com/Banderos14"><picture><source media="(prefers-color-scheme: light)" srcset="assets/buttons/follow-light.svg"><img src="assets/buttons/follow-dark.svg" height="40" alt="Follow me on GitHub"></picture></a>
-  <a href="https://www.linkedin.com/in/anton-shyshenko-82798b310/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/buttons/linkedin-light.svg"><img src="assets/buttons/linkedin-dark.svg" height="40" alt="LinkedIn"></picture></a>
-  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=anton.shyshenko@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/buttons/email-light.svg"><img src="assets/buttons/email-dark.svg" height="40" alt="Write to me"></picture></a>
+  <a href="https://antonshyshenko.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/links/portfolio-light.svg"><img src="assets/links/portfolio-dark.svg" height="40" alt="Open my portfolio"></picture></a>
+  <a href="https://github.com/Banderos14"><picture><source media="(prefers-color-scheme: light)" srcset="assets/links/follow-light.svg"><img src="assets/links/follow-dark.svg" height="40" alt="Follow me on GitHub"></picture></a>
+  <a href="https://www.linkedin.com/in/anton-shyshenko-82798b310/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/links/linkedin-light.svg"><img src="assets/links/linkedin-dark.svg" height="40" alt="LinkedIn"></picture></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=anton.shyshenko@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/links/email-light.svg"><img src="assets/links/email-dark.svg" height="40" alt="Write to me"></picture></a>
 </p>
 
 ## For clients
 
 <p align="center">
-  <a href="https://www.theatre-teteatete.fr/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/tete-light.webp"><img src="assets/cards/tete-dark.webp" width="48%" alt="Tête-à-Tête Theatre: booking, card payments and QR tickets for a theatre in Nice. React, Firebase, Stripe"></picture></a>
+  <a href="https://www.theatre-teteatete.fr/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/projects/tete-light.webp"><img src="assets/projects/tete-dark.webp" width="410" alt="Tête-à-Tête Theatre: booking, card payments and QR tickets for a theatre in Nice. React, Firebase, Stripe"></picture></a>
   &nbsp;
-  <a href="https://www.soloway-artspace.fr/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/soloway-light.webp"><img src="assets/cards/soloway-dark.webp" width="48%" alt="Soloway: the website of an art space in Nice, in three languages. Next.js, Supabase"></picture></a>
+  <a href="https://www.soloway-artspace.fr/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/projects/soloway-light.webp"><img src="assets/projects/soloway-dark.webp" width="410" alt="Soloway: the website of an art space in Nice, in three languages. Next.js, Supabase"></picture></a>
 </p>
 
 ## My own
 
 <p align="center">
-  <a href="https://antonshyshenko.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/portfolio-light.webp"><img src="assets/cards/portfolio-dark.webp" width="48%" alt="My portfolio: open a project and it runs right inside the page. React, Three.js, Blender"></picture></a>
+  <a href="https://antonshyshenko.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/projects/portfolio-light.webp"><img src="assets/projects/portfolio-dark.webp" width="410" alt="My portfolio: open a project and it runs right inside the page. React, Three.js, Blender"></picture></a>
   &nbsp;
-  <a href="https://github.com/Banderos14/BearlyCopy"><picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/bearlycopy-light.webp"><img src="assets/cards/bearlycopy-dark.webp" width="48%" alt="BearlyCopy: a macOS app that keeps your AI agent’s final answer, word for word. SwiftUI, AppKit"></picture></a>
+  <a href="https://github.com/Banderos14/BearlyCopy"><picture><source media="(prefers-color-scheme: light)" srcset="assets/projects/bearlycopy-light.webp"><img src="assets/projects/bearlycopy-dark.webp" width="410" alt="BearlyCopy: a macOS app that keeps your AI agent’s final answer, word for word. SwiftUI, AppKit"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://banderos14.github.io/nice-cafe-landing/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/savva-light.webp"><img src="assets/cards/savva-dark.webp" width="48%" alt="SAVVA: a coffee house landing page with a 3D bean that turns as you scroll. React, Three.js, Blender"></picture></a>
+  <a href="https://banderos14.github.io/nice-cafe-landing/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/projects/savva-light.webp"><img src="assets/projects/savva-dark.webp" width="410" alt="SAVVA: a coffee house landing page with a 3D bean that turns as you scroll. React, Three.js, Blender"></picture></a>
   &nbsp;
-  <a href="https://banderos14.github.io/Coffee-shop/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/brewhaus-light.webp"><img src="assets/cards/brewhaus-dark.webp" width="48%" alt="Brewhaus: my coffee shop concept, from Figma to a working site. React, Tailwind CSS"></picture></a>
+  <a href="https://banderos14.github.io/Coffee-shop/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/projects/brewhaus-light.webp"><img src="assets/projects/brewhaus-dark.webp" width="410" alt="Brewhaus: my coffee shop concept, from Figma to a working site. React, Tailwind CSS"></picture></a>
 </p>
 
 ## Where I learned
 
 <p align="center">
-  <a href="https://banderos14.github.io/react_phone-catalog/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/gadgets-light.webp"><img src="assets/cards/gadgets-dark.webp" width="48%" alt="Nice Gadgets: an online shop with a catalogue, filters, favourites and a cart. React, Vitest, Playwright"></picture></a>
+  <a href="https://banderos14.github.io/react_phone-catalog/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/projects/gadgets-light.webp"><img src="assets/projects/gadgets-dark.webp" width="410" alt="Nice Gadgets: an online shop with a catalogue, filters, favourites and a cart. React, Vitest, Playwright"></picture></a>
   &nbsp;
-  <a href="https://banderos14.github.io/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/first-light.webp"><img src="assets/cards/first-dark.webp" width="48%" alt="My first portfolio: flat shapes, large type, clean colours. React, SCSS Modules"></picture></a>
+  <a href="https://banderos14.github.io/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/projects/first-light.webp"><img src="assets/projects/first-dark.webp" width="410" alt="My first portfolio: flat shapes, large type, clean colours. React, SCSS Modules"></picture></a>
 </p>
 
 ## My year
