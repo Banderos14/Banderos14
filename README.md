@@ -1,8 +1,12 @@
-<a href="https://antonshyshenko.com"><img src="assets/header.svg" width="100%" alt="Anton Shyshenko. Full-stack engineer, strongest in frontend. Nice, France"></a>
+<a href="https://antonshyshenko.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg"><img src="assets/header-dark.svg" width="100%" alt="Ideas that work. My projects and stickers around the words"></picture></a>
 
-Hi, I'm Anton. I build web products end to end: the look, the payments, the panel your team works in. And I stay for what happens after launch.
-
-**[antonshyshenko.com](https://antonshyshenko.com)** · [LinkedIn](https://www.linkedin.com/in/anton-shyshenko-82798b310/) · [Email](mailto:anton.shyshenko@gmail.com)
+<p align="center">
+  <a href="https://antonshyshenko.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/buttons/portfolio-light.svg"><img src="assets/buttons/portfolio-dark.svg" height="34" alt="Open my portfolio"></picture></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/anton-shyshenko-82798b310/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/buttons/linkedin-light.svg"><img src="assets/buttons/linkedin-dark.svg" height="34" alt="LinkedIn"></picture></a>
+  &nbsp;
+  <a href="mailto:anton.shyshenko@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/buttons/email-light.svg"><img src="assets/buttons/email-dark.svg" height="34" alt="Write to me"></picture></a>
+</p>
 
 ## For clients
 
